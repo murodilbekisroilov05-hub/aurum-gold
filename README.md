@@ -1,2 +1,5 @@
-# aurum-gold
-Aurum: personal live gold (XAU/USD) chart, risk calculator and journal
+# Aurum
+
+Personal live gold (XAU/USD) chart with risk calculator, trade journal and alerts.
+
+Live site: https://murodilbekisroilov05-hub.github.io/aurum-gold/
